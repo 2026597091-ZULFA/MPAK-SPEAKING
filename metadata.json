@@ -1,0 +1,6 @@
+{
+  "name": "MPAK Form 5 English Speaking Practice",
+  "description": "An interactive practice tool for Malaysian Form 5 MPAK students preparing for their CEFR A2-level English Speaking Assessment, featuring speech-to-text and AI evaluation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
